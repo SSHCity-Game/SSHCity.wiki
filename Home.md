@@ -18,7 +18,7 @@ Cela lance le jeu avec le compte "tester". Si vous décodez le base64, vous obti
 }
 ```
 
-et la sauvegarde dans la base de donées :
+et la sauvegarde dans la base de données :
 
 ```json
 {"Buildings":[
